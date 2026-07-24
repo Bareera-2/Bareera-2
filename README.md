@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Bareera 👋
 
-<!--
-**Bareera-2/Bareera-2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science undergraduate passionate about Artificial Intelligence and Generative AI.
 
-Here are some ideas to get you started:
+## 🚀 Currently Learning
+- Agentic AI
+- LangChain
+- Retrieval-Augmented Generation (RAG)
+- FastAPI
+- AI Workflows
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+
+- Python
+- LangChain
+- Git
+- GitHub
+- OpenAI Agents SDK
+- Ollama
+
+## 📂 Featured Projects
+
+- 🤖 AI Chatbot using LangChain
+- 📄 RAG Document Question Answering
+- 🧠 NLP Engineering Pipeline
+
+## 📫 Connect with me
+
+LinkedIn:
+www.linkedin.com/in/bareera-mahmud
